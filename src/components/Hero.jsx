@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
-
+import Header from './Header'
+import Badge from './Badge'
 const Hero = () => {
   return (
     <>

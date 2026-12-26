@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 
 const Badge = () => {
     const [flipped, setFlipped] = useState(false);
